@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/shopping-cart-app/static/css/main.ee6411ef.css",
+    "main.js": "/shopping-cart-app/static/js/main.da77b2ef.js",
+    "index.html": "/shopping-cart-app/index.html",
+    "main.ee6411ef.css.map": "/shopping-cart-app/static/css/main.ee6411ef.css.map",
+    "main.da77b2ef.js.map": "/shopping-cart-app/static/js/main.da77b2ef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ee6411ef.css",
+    "static/js/main.da77b2ef.js"
+  ]
+}
